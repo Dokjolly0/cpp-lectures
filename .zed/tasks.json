@@ -1,0 +1,9 @@
+// Project tasks configuration. See https://zed.dev/docs/tasks for documentation.
+[
+  {
+    "label": "C++ Compile Current File",
+    "command": "g++ -std=c++20 $ZED_FILE -o $ZED_STEM.exe",
+    "use_new_terminal": true,
+    "reveal": "always",
+  },
+]
